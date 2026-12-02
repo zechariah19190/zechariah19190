@@ -6,6 +6,7 @@ I'm a developer currently diving deep into **systems programming** with **Rust**
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/language-C-blue)
 
 - 🦀 **Rust**: ownership, borrowing, lifetimes, traits, and fearless concurrency
 - ⚙️ **C++**: modern C++ (C++17/20), the STL, memory management, and OOP
